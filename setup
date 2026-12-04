@@ -1,0 +1,19 @@
+#!/bin/sh
+# Checks for the tools used here. Installs nothing.
+missing=0
+for tool in git xc8-cc pic-as; do
+	if path=$(command -v "$tool"); then
+		echo "ok:      $tool ($path)"
+	else
+		echo "missing: $tool"
+		missing=1
+	fi
+done
+
+if [ "$missing" -ne 0 ]; then
+	echo
+	echo "XC8 (xc8-cc and pic-as) is a free download from Microchip:"
+	echo "https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers"
+	echo "After installing it, add its bin directories to PATH."
+fi
+exit "$missing"
