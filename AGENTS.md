@@ -52,7 +52,8 @@ Ask rather than assume, and record the answers here:
   ideally one per lesson
 - Sign every commit and never bypass signing
 - Squash merge only, and only when asked to
-- The repo is private. Never change its visibility without being asked
+- The repo is public, so don't commit private details. Never change its
+  visibility without being asked
 
 ## Maintenance
 
