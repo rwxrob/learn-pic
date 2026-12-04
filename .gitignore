@@ -1,0 +1,20 @@
+# build output
+build/
+dist/
+*.hex
+*.cof
+*.elf
+*.o
+*.p1
+*.d
+*.lst
+*.map
+*.sym
+*.cmf
+*.sdb
+*.hxl
+*.rlf
+
+# downloaded tutorials
+*.zip
+*.pdf
